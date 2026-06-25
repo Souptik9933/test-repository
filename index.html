@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroKits | Premium Sports Wear</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo">
+            <span class="gradient-text">Aero</span>Kits
+        </div>
+        <ul class="nav-links">
+            <li><button class="tab-btn active" data-target="store">Store</button></li>
+            <li><button class="tab-btn" data-target="about">About</button></li>
+            <li><button class="tab-btn checkout-btn" data-target="checkout">Checkout <span id="cart-count">0</span></button></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Store Tab -->
+        <section id="store" class="tab-content active-tab">
+            <header class="hero">
+                <h1 class="hero-title">Elevate Your <span class="gradient-text">Performance</span></h1>
+                <p class="hero-subtitle">Next-generation premium sports kits designed for champions.</p>
+            </header>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card glass-card">
+                    <div class="image-container">
+                        <img src="C:/Users/soupt/.gemini/antigravity/brain/2a327b39-39e7-4f6d-853f-8d2333dc09ca/football_kit_1782365724325.png" alt="Pro Football Kit" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pro Football Kit</h3>
+                        <p class="product-desc">Aerodynamic fit with moisture-wicking tech.</p>
+                        <div class="product-footer">
+                            <span class="price">$120.00</span>
+                            <button class="add-to-cart-btn" data-id="1" data-name="Pro Football Kit" data-price="120">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card glass-card">
+                    <div class="image-container">
+                        <img src="C:/Users/soupt/.gemini/antigravity/brain/2a327b39-39e7-4f6d-853f-8d2333dc09ca/basketball_kit_1782365738521.png" alt="Elite Basketball Kit" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>Elite Basketball Kit</h3>
+                        <p class="product-desc">Lightweight and breathable for explosive speed.</p>
+                        <div class="product-footer">
+                            <span class="price">$110.00</span>
+                            <button class="add-to-cart-btn" data-id="2" data-name="Elite Basketball Kit" data-price="110">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card glass-card">
+                    <div class="image-container">
+                        <img src="C:/Users/soupt/.gemini/antigravity/brain/2a327b39-39e7-4f6d-853f-8d2333dc09ca/cricket_kit_1782365761031.png" alt="Apex Cricket Kit" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>Apex Cricket Kit</h3>
+                        <p class="product-desc">Maximum comfort and UV protection for long days.</p>
+                        <div class="product-footer">
+                            <span class="price">$135.00</span>
+                            <button class="add-to-cart-btn" data-id="3" data-name="Apex Cricket Kit" data-price="135">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Tab -->
+        <section id="about" class="tab-content">
+            <div class="about-container glass-card">
+                <h2 class="section-title">The <span class="gradient-text">AeroKits</span> Philosophy</h2>
+                <p class="about-text">
+                    Founded in 2026, AeroKits is revolutionizing sportswear. We blend cutting-edge material science with bold, futuristic designs to create apparel that doesn't just look incredible, but fundamentally enhances your performance.
+                </p>
+                <p class="about-text">
+                    Our dark-mode inspired aesthetics and vibrant neon accents are meant for those who play with intensity and stand out from the crowd. No compromises. Just pure performance.
+                </p>
+            </div>
+        </section>
+
+        <!-- Checkout Tab -->
+        <section id="checkout" class="tab-content">
+            <div class="checkout-container">
+                <div class="cart-summary glass-card">
+                    <h2>Your Cart</h2>
+                    <div id="cart-items" class="cart-items-list">
+                        <!-- Cart items injected here via JS -->
+                        <p class="empty-cart-msg">Your cart is empty.</p>
+                    </div>
+                    <div class="cart-total">
+                        <span>Total:</span>
+                        <span id="cart-total-price">$0.00</span>
+                    </div>
+                </div>
+
+                <div class="checkout-form glass-card">
+                    <h2>Checkout Details</h2>
+                    <form id="payment-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Shipping Address</label>
+                            <textarea id="address" required placeholder="123 Neon Street, Cyber City"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" id="place-order-btn" disabled>Place Order</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
